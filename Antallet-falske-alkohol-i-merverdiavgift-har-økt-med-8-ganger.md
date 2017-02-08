@@ -1,4 +1,4 @@
-![Byen](http://wallpaperstock.net/city-silhouette_wallpapers_14203_1920x1080.jpg)
+![](http://wallpaperstock.net/city-silhouette_wallpapers_14203_1920x1080.jpg)
 Antallet falske alkohol i merverdiavgift har økt med 8 ganger
 I 2016, den Novosibirsk regionen oversvømmet falske alkohol.
 
