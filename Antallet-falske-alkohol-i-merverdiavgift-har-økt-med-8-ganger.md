@@ -9,4 +9,4 @@ Generelt volumet av Sibir beslaglagt falske alkohol for året økte med nesten t
 
 Siberian leder i antall piratkopierte varer som ble beslaglagt i 2016 var den Irkutsk-regionen med indeksen mer enn 1,1 millioner liter. Den mest aktive finne falske alkohol i regionen begynte i slutten av desember, da en masse forgiftning av en alkohol "Hawthorn" skjedde i Irkutsk.
 
-I desember 2016 NGS.NOVOSTI snakket om hvordan de Novosibirsk politiet fant i Ob underjordiske anlegg for produksjon av vodka "Good bjørn". Og tidligere ulovlig verksted for Casino produksjon av elite vodka "Finland", polititjenestemenn som dekkes i Oktyabrsky-distriktet i Novosibirsk.
+I desember 2016 NGS.NOVOSTI snakket om hvordan de Novosibirsk politiet fant i Ob underjordiske anlegg for produksjon av vodka "Good bjørn". Og tidligere ulovlig verksted for Casino produksjon av elite vodka "Finland", polititjenestemenn som dekkes i Oktyabrsky-distriktet 
